@@ -14,5 +14,18 @@ A simple test program can be compiled using cmake or the Code::Blocks project in
 
 _NOTE: For Windows users, compiling via mingw should work._
 
+### Documentation
+OYAJSon is fully documented, and can have documentation generated via Doxygen
+
 ### Usage
-More to come soon. For now, just take a look at main.cpp and the JSonValue class documentation in OYAJSon.h
+    OYAJSon::JSonValue v(OYAJSon::Object{
+        {"num_val", 5},
+        {"str_val", "this is a test string"},
+        {"bool_val", true},
+        {"null_val", nullptr},
+        {"obj_val", OYAJSon::Object{
+            {"Value1", 100},
+            {"Value2", "String at depth 2"}
+        }},
+        {"arr_val", OYAJSon::Array{1, true, "String in Array"}}
+    });
